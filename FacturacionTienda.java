@@ -90,6 +90,8 @@ public final class  FacturacionTienda {
             return subtotal - (subtotal * DESCUENTO_ESTUDIANTE);
         } else if (tipoCliente == 2) {
             return subtotal - (subtotal * DESCUENTO_JUBILADO);
+        } else if (tipoCliente == 3) {
+            return subtotal - (subtotal * 0.12);
         }
         return subtotal;
     }
