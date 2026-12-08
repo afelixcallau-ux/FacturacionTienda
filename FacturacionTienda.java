@@ -84,7 +84,7 @@ public final class  FacturacionTienda {
         return subtotal;
     }
 
-    private static double aplicarDescuento(final int tipoCliente,
+      private static double aplicarDescuento(final int tipoCliente,
             final double subtotal) {
         if (tipoCliente == 1) {
             return subtotal - (subtotal * DESCUENTO_ESTUDIANTE);
@@ -92,6 +92,8 @@ public final class  FacturacionTienda {
             return subtotal - (subtotal * DESCUENTO_JUBILADO);
         } else if (tipoCliente == 3) {
             return subtotal - (subtotal * 0.12);
+        } else if (tipoCliente == 4) {
+            return subtotal - (subtotal * 0.20);
         }
         return subtotal;
     }
