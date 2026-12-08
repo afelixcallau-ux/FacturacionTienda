@@ -1,14 +1,46 @@
+/**
+ * Calcula el importe final de las compras de una tienda.
+ *
+ * @author Adrian
+ * @version 1.0
+ */
 public final class  FacturacionTienda {
 
+    /** Precio usado en la prueba.
+    */
     private static final double PRECIO_PRUEBA = 100.0;
+
+    /** Multiplicador del IVA (21%).
+    */
+
+
     private static final double IVA = 1.21;
+
+
+    /** recargos porenvio urgente a domicilio.
+    */
+
+
     private static final double RECARGO_ENVIO = 4.95;
+
+    /** Descuneto aplicado a jubilados (15%).
+     */
+
     private static final double DESCUENTO_JUBILADO = 0.15;
+
+    /** Descuento aplicado a estudiantes (10%).
+    */
     private static final double DESCUENTO_ESTUDIANTE = 0.10;
 
     private  FacturacionTienda() {
         }
 
+
+      /**
+     * Punto de entrada del programa.
+     *
+     * @param args argumentos de línea de comandos
+     */
     public static void main(final String[] args) {
         // Prueba de funcionamiento:
         // precioBase = 100.0, unidades = 2,
@@ -16,6 +48,16 @@ public final class  FacturacionTienda {
         double resultado = calcularImporteTotal(PRECIO_PRUEBA, 2, 1, true);
         System.out.println("Importe total a pagar: " + resultado);
     }
+
+        /**
+     * Calcula el importe total aplicando descuento, envío e IVA.
+     *
+     * @param precioBase  precio de una unidad
+     * @param unidades    número de unidades
+     * @param tipoCliente 1 = estudiante, 2 = jubilado
+     * @param conEnvio    true si lleva envío urgente
+     * @return importe total con IVA
+     */
 
     public static double calcularImporteTotal(final double precioBase,
         final int unidades, final int tipoCliente, final  boolean conEnvio) {
